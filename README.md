@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SANTIAGO%20A.%20CRISTIANO&fontSize=42&fontColor=39FF14&animation=fadeIn&fontAlignY=38&desc=.NET%20Developer%20%7C%20ERP%20%C2%B7%20Cloud%20%C2%B7%20IA%20aplicada&descAlignY=58&descSize=18&descColor=00FFF9" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,55:161b2e,100:1f2a44&height=150&section=header&text=Santiago%20Alfonso%20Cristiano&fontSize=38&fontColor=E6EDF3&fontAlignY=42&desc=Desarrollador%20de%20Software%20.NET%20%C2%B7%20ERP%20%C2%B7%20Cloud%20%C2%B7%20IA%20aplicada&descSize=16&descColor=58A6FF&descAlignY=70" width="100%"/>
 
 </div>
 
@@ -8,26 +8,26 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 
-<img src="assets/retrato-puntos.svg" width="100%" alt="Retrato en puntos de Santiago Alfonso Cristiano"/>
+<img src="assets/retrato-puntos.svg" width="100%" alt="Retrato de Santiago Alfonso Cristiano"/>
 
 </td>
 <td width="50%" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2600&pause=700&color=39FF14&vCenter=true&width=380&lines=%3E+whoami;santiago.cristiano+--role+dotnet-dev;%3E+deploy+--env+produccion;status%3A+ONLINE+%7C+compilando+el+futuro..." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=58A6FF&vCenter=true&width=380&lines=Software+empresarial+a+la+medida;ERP%2C+contabilidad%2C+n%C3%B3mina+y+tributario;.NET+10+%C2%B7+SQL+Server+%C2%B7+Azure;Disponible+para+proyectos+remotos" alt="Especialidades"/>
 
 ```yaml
 rol:      Desarrollador de Software .NET
-empresa:  Aurotech  (mar. 2026 → hoy)
+empresa:  Aurotech · mar. 2026 – hoy
 modo:     Freelance · Remoto
 base:     Bogotá, Colombia
-stack:    C# · .NET 10 · SQL Server · Azure
-extra:    Blazor · MAUI · React · TypeScript
-ia:       Claude Code · MCP · subagentes
+núcleo:   C# · .NET 10 · SQL Server · Azure
+frontend: Blazor · .NET MAUI · React · TypeScript
+ia:       Claude Code · servidores MCP · agentes
 ```
 
-![Profile Views](https://komarev.com/ghpvc/?username=Cristiano10-dev&color=39FF14&style=flat-square&label=SIGNAL+RECEIVED)
-![Status](https://img.shields.io/badge/STATUS-EN_LÍNEA-39FF14?style=flat-square&labelColor=0d1117)
-![Freelance](https://img.shields.io/badge/FREELANCE-DISPONIBLE-00FFF9?style=flat-square&labelColor=0d1117)
+[![Email](https://img.shields.io/badge/santicris232@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:santicris232@gmail.com)
+![Disponible](https://img.shields.io/badge/freelance-disponible-58A6FF?style=flat-square&labelColor=0d1117)
+![Visitas](https://komarev.com/ghpvc/?username=Cristiano10-dev&color=58A6FF&style=flat-square&label=visitas)
 
 </td>
 </tr>
@@ -35,13 +35,13 @@ ia:       Claude Code · MCP · subagentes
 
 ---
 
-### `// 01. IDENTIDAD`
+## `01` &nbsp;Sobre mí
 
-> Desarrollo software a la medida para empresas que necesitan ordenar su operación: ERP, módulos contables, tributarios y de nómina, aplicaciones web y móviles, reportes y automatización. Trabajo **en producción** sobre dos productos empresariales en .NET y SQL Server, y construyo productos propios de punta a punta. Vengo de cuatro años manejando datos financieros y operativos, así que entiendo el negocio antes de escribir la primera línea.
+Desarrollo software a la medida para empresas que necesitan ordenar su operación: ERP, módulos contables, tributarios y de nómina, aplicaciones web y móviles, reportes y automatización de procesos. Trabajo en producción sobre dos productos empresariales en .NET y SQL Server y construyo productos propios de punta a punta. Vengo de cuatro años manejando datos financieros y operativos, así que entiendo el negocio antes de escribir la primera línea de código.
 
 <div align="center">
 
-| `+330` | `+240` | `+200` | `9` |
+| **+330** | **+240** | **+200** | **9** |
 |:---:|:---:|:---:|:---:|
 | commits en 8 meses | Pull Requests fusionados | work items resueltos | módulos de negocio |
 
@@ -49,36 +49,38 @@ ia:       Claude Code · MCP · subagentes
 
 ---
 
-### `// 02. SISTEMAS EN PRODUCCIÓN`
+## `02` &nbsp;Sistemas en producción
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**🏢 Aurosoft — ERP multiempresa**
+### Aurosoft
+<sub>ERP multiempresa para empresas colombianas</sub>
 
-ERP para empresas colombianas en ASP.NET Core 10, en plena migración desde .NET Core 3.1, con arquitectura multi-tenant sobre SQL Server.
+ASP.NET Core 10 en migración desde .NET Core 3.1, con arquitectura multi-tenant sobre SQL Server y clientes en producción.
 
-- Núcleo del módulo **tributario**: declaración, correcciones, presentación y pago, candado de períodos
+- Núcleo del módulo **tributario**: declaración, correcciones, presentación, pago y bloqueo de períodos declarados
 - **Nómina electrónica** ante la DIAN, contratos, novedades y cargues masivos
-- **Seguridad**: autorización que niega por defecto, roles por acción, antiforgery
+- **Seguridad**: autorización que niega por defecto, roles por acción y antiforgery
 - Activos fijos, diferidos, cartera, tesorería y flujo de compras con aprobaciones
 
-`C#` `.NET 10` `EF Core` `Dapper` `SQL Server` `Azure DevOps`
+<sub>`C#` `.NET 10` `EF Core` `Dapper` `SQL Server` `Azure DevOps`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**⚡ Fact2Go — Facturación en sitio**
+### Fact2Go
+<sub>Facturación en sitio de servicios públicos</sub>
 
-Plataforma web y móvil para facturación de servicios públicos: lectura de medidores con **OCR**, cuadrillas, ciclos y auditoría.
+Plataforma web y móvil para lectura de medidores con OCR, cuadrillas, ciclos de facturación y auditoría.
 
 - Rediseño integral del frontend con el sistema de diseño **Fact2Go DS**
-- Shell con paleta de comandos `Ctrl+K`, API tipada y JWT con refresh
+- Paleta de comandos, capa de API tipada y autenticación JWT con renovación
 - App móvil en **.NET MAUI** reestructurada en capas sobre .NET 10
-- 11 subagentes de IA por rol integrados al equipo
+- Equipo asistido por 11 agentes de IA especializados por rol
 
-`Blazor WASM` `.NET MAUI` `Web API` `Telerik` `Azure`
+<sub>`Blazor WASM` `.NET MAUI` `Web API` `Telerik` `Azure`</sub>
 
 </td>
 </tr>
@@ -86,69 +88,60 @@ Plataforma web y móvil para facturación de servicios públicos: lectura de med
 
 ---
 
-### `// 03. STACK TECNOLÓGICO`
+## `03` &nbsp;Stack tecnológico
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,azure,docker,git,githubactions&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,azure,docker,git,githubactions,react,ts,js&theme=dark&perline=9" />
 <br/>
-<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,nodejs&theme=dark" />
-<br/>
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,mysql,vercel,cloudflare&theme=dark" />
-
-<br/><br/>
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=0d1117)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white&labelColor=0d1117)
-![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0d1117)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white&labelColor=0d1117)
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-CC785C?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117)
-![MCP](https://img.shields.io/badge/MCP_Servers-39FF14?style=for-the-badge&logo=anthropic&logoColor=black&labelColor=0d1117)
-![Copilot](https://img.shields.io/badge/GitHub_Copilot-8A2BE2?style=for-the-badge&logo=githubcopilot&logoColor=white&labelColor=0d1117)
+<img src="https://skillicons.dev/icons?i=nextjs,tailwind,nodejs,python,fastapi,postgres,supabase,vercel,cloudflare&theme=dark&perline=9" />
 
 </div>
 
-| Capa | Herramientas |
+| Área | Tecnologías |
 |---|---|
-| **Backend** | `C#` · `.NET 10` · `ASP.NET Core MVC / Web API` · `EF Core` · `Dapper` · `Identity + JWT` · `Serilog` · `Node.js` · `FastAPI` |
-| **Datos** | `SQL Server` · `PostgreSQL` · `Supabase (RLS, RPC)` · `MySQL` · `SQLite` |
-| **Frontend** | `Blazor WASM` · `.NET MAUI` · `Razor` · `React` · `TypeScript` · `Telerik` · `Tailwind` |
-| **Cloud / DevOps** | `Azure App Service` · `Blob Storage` · `Azure Pipelines` · `IIS` · `GitHub Actions` · `Docker` |
-| **Calidad** | `xUnit` · `MSTest` · `Vitest` · `Playwright` · `code review por PR` · `Scrum` |
-| **Seguridad** | `OWASP` · `roles por acción` · `aislamiento multiempresa` · `GHSA` |
+| **Backend** | C# · .NET 10 · ASP.NET Core MVC / Web API · EF Core · Dapper · Identity + JWT · Serilog · Node.js · FastAPI |
+| **Datos** | SQL Server · PostgreSQL · Supabase (RLS, RPC) · MySQL · SQLite |
+| **Frontend** | Blazor WebAssembly · .NET MAUI · Razor · React · TypeScript · Telerik · Tailwind CSS |
+| **Cloud y DevOps** | Azure App Service · Blob Storage · Azure Pipelines · IIS · GitHub Actions · Docker |
+| **Calidad** | xUnit · MSTest · Vitest · Playwright · code review por Pull Request · Scrum |
+| **Seguridad** | OWASP · autorización por roles · aislamiento multiempresa · gestión de vulnerabilidades |
+| **IA aplicada** | Claude Code · servidores MCP · subagentes especializados · GitHub Copilot |
 
 ---
 
-### `// 04. PRODUCTOS PROPIOS`
+## `04` &nbsp;Productos propios
 
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
 
-**💆 CristaSpa**
+**CristaSpa**
+<br/><sub>SaaS de reservas</sub>
 
-SaaS multiempresa de reservas con Row Level Security, cuatro roles, reglas de negocio en RPC y ~80 pruebas con CI.
+Plataforma multiempresa con Row Level Security, cuatro roles, reglas de negocio en RPC y ~80 pruebas con CI.
 
-`Supabase` `Playwright` `GH Actions`
-
-</td>
-<td width="33%" valign="top">
-
-**💸 Punto de Escape**
-
-Finanzas personales offline-first: presupuesto, deudas con intereses, metas e importación validada desde Excel.
-
-`React` `TypeScript` `IndexedDB` `Vitest`
+<sub>`Supabase` `Playwright` `GitHub Actions`</sub>
 
 </td>
 <td width="33%" valign="top">
 
-**🏋️ Gym Cristiano**
+**Punto de Escape**
+<br/><sub>Finanzas personales</sub>
 
-Plataforma entrenador–alumno con API JWT, planes semanales, buscador sobre 1.324 ejercicios y gráficas de progreso.
+Aplicación offline-first: presupuesto, deudas con intereses, metas e importación validada desde Excel.
 
-`FastAPI` `React 19` `Tailwind`
+<sub>`React` `TypeScript` `IndexedDB` `Vitest`</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Gym Cristiano**
+<br/><sub>Entrenador y alumno</sub>
+
+API con JWT, planes semanales, buscador sobre 1.324 ejercicios y gráficas de progreso.
+
+<sub>`FastAPI` `React 19` `Tailwind CSS`</sub>
 
 </td>
 </tr>
@@ -156,77 +149,31 @@ Plataforma entrenador–alumno con API JWT, planes semanales, buscador sobre 1.3
 
 ---
 
-### `// 05. REPOSITORIOS DESTACADOS`
+## `05` &nbsp;Repositorios destacados
 
 <div align="center">
 
-<a href="https://github.com/Cristiano10-dev/Spas-DEMO">
-  <img src="assets/repo-spas-demo.png" width="90%" alt="Spas-DEMO" />
-</a>
-
+<a href="https://github.com/Cristiano10-dev/Spas-DEMO"><img src="assets/repo-spas-demo.png" width="90%" alt="Spas-DEMO" /></a>
 <br/><br/>
-
-<a href="https://github.com/Cristiano10-dev/martes">
-  <img src="assets/repo-martes.png" width="90%" alt="martes" />
-</a>
-
+<a href="https://github.com/Cristiano10-dev/martes"><img src="assets/repo-martes.png" width="90%" alt="martes" /></a>
 <br/><br/>
-
-<a href="https://github.com/Cristiano10-dev/Sala-de-juntas-">
-  <img src="assets/repo-sala-de-juntas.png" width="90%" alt="Sala de Juntas" />
-</a>
+<a href="https://github.com/Cristiano10-dev/Sala-de-juntas-"><img src="assets/repo-sala-de-juntas.png" width="90%" alt="Sala de Juntas" /></a>
 
 </div>
 
 ---
 
-### `// 06. MODO TERMINAL`
-
-<details>
-<summary><code>$ cat santiago.braille</code></summary>
-
-```text
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠀⠀⠀⠀⠘⠿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠀⠟
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⢀⣠⣾⣷⣤⣤⣦⣴⣤⣤⡀
-⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣦⣤
-⠀⠀⠀⠀⠀⡄⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⡀
-⠀⠀⠀⢀⣰⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⣄
-⠀⠀⢀⢾⣿⣿⣿⣿⣿⡟⠛⠉⠿⠿⠟⠛⠛⠻⠿⠿⣿⠿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⠀⠀⢺⣾⣿⣿⡟⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢿⣿⣿⣿⣿⣿⣿⠁
-⠀⠀⠸⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⡀⠀⠀⠀⠀⠈⠻⣿⣿⣿⡟
-⠀⠀⠈⡟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣴⣶⣿⣿⣿⣿⠿⡇⠀⠀⠀⠀⠀⠋⠁⢻⣷
-⠀⠀⠀⠇⠀⠀⠀⠀⠀⠀⠀⠀⡐⠻⠛⠋⠉⠀⠀⠀⠀⢻⠋⠀⠀⠠⠦⣤⣠⣤⡈⣿
-⠀⠀⠀⣀⣴⠾⠿⠿⢿⣶⣴⣾⠀⠀⠀⢀⡤⢶⣶⣶⣦⠈⡆⠀⠀⠀⠀⠀⠀⠀⠉⠀⢀⢀
-⢲⣄⠀⠀⠀⠀⢀⣠⣴⣿⡟⢻⣆⠙⠋⠙⠒⠈⠛⠉⠀⠀⡇⠀⠀⠀⠀⠀⠀⢀⣤⠀⠸⡟
-⢻⠈⠛⠛⠀⠄⠈⠛⠛⠻⠀⠈⢮⣻⣦⣄⡀⠀⠀⠀⠀⠜⠁⠀⠀⠀⠀⠀⠀⠈⣽⣿⠆⠃
-⠀⢣⠀⠀⠀⠀⠀⠀⢀⡄⠀⠀⢠⣿⡿⠭⠥⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣘⡋⠀⠈
-⠀⠀⠳⢄⣀⣀⣀⠤⠚⠀⠀⠀⠈⠛⠿⢷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⣇
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡴⠶⠀⠘⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⡿
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⡀⢴⠶⠖⠶⠦⢤⣄⠀⠀⠀⠀⠀⠀⠀⣠⣼⡏
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣀⣤⣤⣤⣤⠀⠈⠁⠀⠀⠀⠠⢖⠈⣽⡿⢁⡀⡀
-⠀⠀⠀⠀⠀⠀⣀⡄⠀⠈⠁⠉⠉⠀⠈⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⣹⣷⡟⠁⠘⡧⢻⡄
-⣿⣿⣿⣿⣿⣿⣿⣿⣄⡀⠀⠀⠀⡤⠀⠀⠀⠀⠀⢀⣤⣄⣀⣀⣿⡿⠋⠀⠀⢀⠃⢸⣿⣄⠀⣀⣠⣤⣤⣤
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀⠈⠀⠀⠀⠀⣠⣾⣿⣿⣿⠟⠉⠀⠀⠀⡠⠂⠀⣾⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠹⣦⣄⣀⣰⣠⣀⣀⣿⣿⠿⠋⠁⠀⠀⠀⣠⠞⠁⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿
-```
-
-</details>
-
----
-
-### `// 07. CANAL DE CONTACTO`
+## `06` &nbsp;Contacto
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santicris232@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cristiano10-dev)
+[![Email](https://img.shields.io/badge/Email-santicris232%40gmail.com-58A6FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b2e)](mailto:santicris232@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Cristiano10--dev-58A6FF?style=for-the-badge&logo=github&logoColor=white&labelColor=161b2e)](https://github.com/Cristiano10-dev)
 
-</div>
+<br/>
 
-<div align="center">
+<sub>Disponible para proyectos remotos · ERP, aplicaciones web y automatización a la medida</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-**`> conexión estable — sesión abierta para nuevos proyectos_`**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f2a44,45:161b2e,100:0d1117&height=6&section=footer" width="100%"/>
 
 </div>
