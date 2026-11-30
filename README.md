@@ -25,7 +25,7 @@ extra:    Blazor · MAUI · React · TypeScript
 ia:       Claude Code · MCP · subagentes
 ```
 
-![Profile Views](https://komarev.com/ghpvc/?username=santicris232-netizen&color=39FF14&style=flat-square&label=SIGNAL+RECEIVED)
+![Profile Views](https://komarev.com/ghpvc/?username=Cristiano10-dev&color=39FF14&style=flat-square&label=SIGNAL+RECEIVED)
 ![Status](https://img.shields.io/badge/STATUS-EN_LÍNEA-39FF14?style=flat-square&labelColor=0d1117)
 ![Freelance](https://img.shields.io/badge/FREELANCE-DISPONIBLE-00FFF9?style=flat-square&labelColor=0d1117)
 
@@ -160,19 +160,19 @@ Plataforma entrenador–alumno con API JWT, planes semanales, buscador sobre 1.3
 
 <div align="center">
 
-<a href="https://github.com/santicris232-netizen/Spas-DEMO">
+<a href="https://github.com/Cristiano10-dev/Spas-DEMO">
   <img src="assets/repo-spas-demo.png" width="90%" alt="Spas-DEMO" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/santicris232-netizen/martes">
+<a href="https://github.com/Cristiano10-dev/martes">
   <img src="assets/repo-martes.png" width="90%" alt="martes" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/santicris232-netizen/Sala-de-juntas-">
+<a href="https://github.com/Cristiano10-dev/Sala-de-juntas-">
   <img src="assets/repo-sala-de-juntas.png" width="90%" alt="Sala de Juntas" />
 </a>
 
@@ -219,7 +219,7 @@ Plataforma entrenador–alumno con API JWT, planes semanales, buscador sobre 1.3
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santicris232@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/santicris232-netizen)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cristiano10-dev)
 
 </div>
 
